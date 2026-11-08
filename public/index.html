@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiplayerova Hra - Chyt tecku</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <h1>Chyt červenou tečku!</h1>
+    
+    <!-- Žebříček hráčů -->
+    <div id="score-board">
+        <h3>Žebříček hráčů</h3>
+        <ul id="players-list"></ul>
+    </div>
+    
+    <!-- Herní plocha a tečka -->
+    <div id="gameCanvas">
+        <div id="target"></div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/game.js"></script>
+</body>
+</html>
