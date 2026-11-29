@@ -7,7 +7,7 @@ COPY package*.json ./
 
 RUN npm install --omit=dev
 
-COPY index.js ./
+COPY game.js ./
 COPY public ./public
 
 EXPOSE 3000
